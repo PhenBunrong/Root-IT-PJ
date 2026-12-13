@@ -19,7 +19,8 @@
 	<link rel="shortcut icon" href="{{asset('favicon.ico')}}">
 	<link href="{{asset('public/css/bootstrap.min.css')}}" rel="stylesheet">
 	<link href="{{asset('public/css/bootstrap.css')}}" rel="stylesheet">
-	<link rel="stylesheet" href="{{asset('public/css/fontawesome.min.css')}}">
+	<link rel="stylesheet" href="{{asset('public/node_modules/@fortawesome/fontawesome-free/css/all.min.css')}}">
+	<link rel="stylesheet" href="{{asset('public/node_modules/@fortawesome/fontawesome-free/css/v4-shims.min.css')}}">
 	<link rel="stylesheet" type="text/css" href="{{asset('public/css/animate.css')}}" />
 	<link rel="stylesheet" type="text/css" href="{{asset('public/css/nav.css')}}" />
 	<link rel="stylesheet" type="text/css" href="{{asset('public/css/nav-desk.css')}}" />
@@ -37,7 +38,6 @@
 	<link rel="stylesheet" href="{{asset('css/alertify.min.css')}}"/>
 
 	
-	<script src="https://kit.fontawesome.com/23412c6a8d.js"></script>
 
 </head>
 <body class="demo-1">

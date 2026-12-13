@@ -69,7 +69,7 @@
                   <p>New Orders</p>
                 </div>
                 <div class="icon">
-                  <i class="ion ion-bag"></i>
+                  <i class="fas fa-shopping-bag" aria-hidden="true"></i>
                 </div>
                 <a href="{{route('order.index')}}" class="small-box-footer">More info <i class="fa fa-arrow-circle-right"></i></a>
               </div>
@@ -90,7 +90,7 @@
                 <p>Categories</p>
                 </div>
                 <div class="icon">
-                  <i class="ion ion-stats-bars"></i>
+                  <i class="fas fa-chart-bar" aria-hidden="true"></i>
                 </div>
                 <a href="#" class="small-box-footer">More info <i class="fa fa-arrow-circle-right"></i></a>
               </div>
@@ -111,7 +111,7 @@
                 <p>Products</p>
                 </div>
                 <div class="icon">
-                  <i class="ion ion-pie-graph"></i>
+                  <i class="fas fa-chart-pie" aria-hidden="true"></i>
                 </div>
                 <a href="#" class="small-box-footer">More info <i class="fa fa-arrow-circle-right"></i></a>
               </div>
@@ -133,7 +133,7 @@
                   <p>User Registrations</p>
                 </div>
                 <div class="icon">
-                  <i class="ion ion-person-add"></i>
+                  <i class="fas fa-user-plus" aria-hidden="true"></i>
                 </div>
                 <a href="{{url('admin\register-user')}}" class="small-box-footer">More info <i class="fa fa-arrow-circle-right"></i></a>
               </div>

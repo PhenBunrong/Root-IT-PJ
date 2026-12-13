@@ -36,9 +36,8 @@
 
     <link rel="stylesheet" href="{{asset('select2/css/select2.min.css')}}">
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-    <!-- Ionicons -->
-    <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+    <link rel="stylesheet" href="{{asset('public/node_modules/@fortawesome/fontawesome-free/css/all.min.css')}}">
+    <link rel="stylesheet" href="{{asset('public/node_modules/@fortawesome/fontawesome-free/css/v4-shims.min.css')}}">
     <!-- Theme style -->
     <link rel="stylesheet" href="{{asset('dist/css/AdminLTE.min.css')}}">
     <!-- AdminLTE Skins. Choose a skin from the css/skins
@@ -69,7 +68,6 @@
     <link rel="stylesheet" href="{{asset('aos-master/dist/aos.css')}}">
 
     <!-- fontawesome -->
-    <script src="https://kit.fontawesome.com/23412c6a8d.js"></script>
 
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
